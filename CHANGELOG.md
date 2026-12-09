@@ -2,6 +2,25 @@
 
 Player-facing updates for **Ants & Uncles**.
 
+## v0.24.5 - 2026-12-09
+
+### 3D Rendering & Visuals
+- **Faster 3D terrain:** Accelerated 3D terrain rendering in WebGL2 and native OpenGL using a GPU color lookup table, pre-baked per-chunk land albedo textures, and WebGL2 fill-rate optimizations.
+- **World-space weather:** Anchored rain and lightning weather effects cleanly to world space.
+
+### Gameplay, Tutorial & UI
+- **Basic Tutorial Lesson 9 (Teammate Pings):** Learn quick ping and radial tactical callouts alongside an AI ally.
+- **Unified navigation & mobile top bar:** Unified the top navigation bar across Play, Matches, and Replays pages with deep links into Settings and Profile, plus a compact 54px mobile portrait top bar with a slide-down hamburger menu drawer.
+- **Cleaner resolution picker:** Simplified the Video resolution picker to clean aspect-matched height tiers (Auto (Native) plus 720p, 900p, 1080p, 1440p, and 4K) with reliable web settings persistence.
+- **Numerical lobby pool:** Replaced themed lobby names with a clean 25-room pool (Lobby #1 through Lobby #25) with live sidebar ping telemetry and synchronized lobby team colors across desktop and web clients.
+- **Windows shortcuts:** Added direct Ants Desktop and Start Menu shortcuts in the Windows installer.
+
+### Fixes
+- Fixed intro music bleeding into active matches, replay scrub and embedded iframe audio overlap, and Web Settings Controls clipping with a clean single-column keybind layout and Reset zoom label.
+- Fixed web replay and mapmaker map path resolution, popup audio handoff, and Leave Game confirmation handling in browser matches.
+- Fixed Electron desktop Discord avatars (eliminating sidebar flicker and stale failed-image retries) and bundled 3D model packs cleanly without compressed duplicates.
+- Fixed unsigned macOS auto-updater fallback (offering a direct Download Update action) and resolved Name-Sheet and Guest-Welcome modal clipping.
+
 ## v0.24.4 — 2026-12-09
 
 ### 3D Models, Animations & Visuals
