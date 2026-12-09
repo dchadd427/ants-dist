@@ -8,11 +8,27 @@ Grab the latest installer from the [**Releases**](https://github.com/dchadd427/a
 
 | Platform | Package | Notes |
 | --- | --- | --- |
-| **Windows** | `Ants & Uncles Setup <version>.exe` | Standard NSIS installer with automatic updates |
-| **macOS (Apple Silicon)** | `Ants & Uncles-<version>-arm64.dmg` | Drag **Ants & Uncles** to Applications (`.zip` also included for auto-updates) |
+| **Windows** | `Ants.Uncles.Setup.<version>.exe` | Standard NSIS installer with automatic updates |
+| **macOS (Apple Silicon / Intel)** | `Ants & Uncles-<version>-arm64.dmg` / `-x64.dmg` | Drag **Ants & Uncles** to Applications |
 | **Linux** | `Ants-and-Uncles-<version>-x86_64.AppImage` | `chmod +x` and run directly |
 
 You can also play directly in your browser at **[play.playants.org](https://play.playants.org)**.
+
+## Running the Standalone Game Binary (Without the Electron Client)
+
+Every desktop installer already includes the standalone native `ants` game binary (with the built-in 3D Start Menu, solo/bot matches, Interactive Tutorial, and standalone **Online Lobbies**) alongside all 3D models and assets:
+
+- **Windows:** Use the **Ants** Desktop or Start Menu shortcut installed alongside **Ants & Uncles** (or run `%LOCALAPPDATA%\Programs\ants-and-uncles-client\resources\bin\ants.exe --data-root "%LOCALAPPDATA%\Programs\ants-and-uncles-client\resources"`).
+- **macOS:** Run from Terminal:
+  ```bash
+  "/Applications/Ants & Uncles.app/Contents/Resources/bin/ants" --data-root "/Applications/Ants & Uncles.app/Contents/Resources"
+  ```
+  (Or right-click **Ants & Uncles.app** -> **Show Package Contents** -> `Contents/Resources/bin/ants`.)
+- **Linux (AppImage):** Extract the AppImage once and run the bundled binary directly:
+  ```bash
+  ./Ants-and-Uncles-<version>-x86_64.AppImage --appimage-extract
+  ./squashfs-root/resources/bin/ants --data-root ./squashfs-root/resources
+  ```
 
 ## Verify Downloads
 
@@ -25,7 +41,7 @@ shasum -a 256 -c SHA256SUMS --ignore-missing
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash "Ants & Uncles Setup 0.24.4.exe" -Algorithm SHA256
+Get-FileHash "Ants.Uncles.Setup.0.24.4.exe" -Algorithm SHA256
 ```
 
 ## Changelog
