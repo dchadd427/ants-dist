@@ -2,6 +2,20 @@
 
 Player-facing updates for **Ants & Uncles**.
 
+## v0.25.0 - 2026-12-09
+
+### Gameplay & UI
+- **Neutral pre-placed map bombs:** Maps can now feature pre-placed neutral bombs ready to shake up the battlefield.
+- **3v1 teams:** Added support for asymmetric 3v1 team setups in lobbies and matches.
+- **Hold `Tab` scoreboard:** Hold `Tab` during a match to view the live scoreboard at a glance.
+- **Lobby & guest polish:** Refined hover feedback and guest player handling in lobbies.
+
+### 3D Rendering & Performance
+- **WebGL2 sharpness & performance:** Improved 3D rendering crispness and smoother frame pacing.
+
+### Mobile & Desktop
+- **Mobile chat & controls:** Added long-press chat actions, an 879-emoji picker, and voice-to-text input on mobile.
+- **Windows native launch:** Fixed Windows native launches so the game opens cleanly without a background console window.
 ## v0.24.5 - 2026-12-09
 
 ### 3D Rendering & Visuals
@@ -21,7 +35,7 @@ Player-facing updates for **Ants & Uncles**.
 - Fixed Electron desktop Discord avatars (eliminating sidebar flicker and stale failed-image retries) and bundled 3D model packs cleanly without compressed duplicates.
 - Fixed unsigned macOS auto-updater fallback (offering a direct Download Update action) and resolved Name-Sheet and Guest-Welcome modal clipping.
 
-## v0.24.4 — 2026-12-09
+## v0.24.4 â€” 2026-12-09
 
 ### 3D Models, Animations & Visuals
 - **Noise-free shadows:** Replaced per-pixel random shadow rotation with deterministic Gaussian-weighted PCF filtering (plus a smooth circular disk filter for Snow, Overcast, Storm, Night, and Twilight) for clean shadow edges across every quality tier.
