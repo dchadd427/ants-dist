@@ -2,6 +2,53 @@
 
 Player-facing updates for **Ants & Uncles**.
 
+## v0.27.4 - 2026-12-12
+
+### Highlights
+- **All Active Lobbies Visible:** Every active public and private lobby (including full, starting, and rematch-reserved rooms) now appears in the lobby list, while private room codes and non-host player names stay hidden.
+- **Direct Desktop Updates:** Desktop app updates and download links now point directly to [`dchadd427/ants` Releases](https://github.com/dchadd427/ants/releases/latest). This is the final bridge release on `dchadd427/ants-dist` so existing installations transition seamlessly.
+
+### Fixes
+- Cleared stale `WAITING` and `PLAYING` player presence statuses across the desktop hub, web lobby, and native client when leaving a lobby, finishing a solo match, or failing to join a room.
+- Disabled **Join** and skipped **Quick Join** on full, private, starting, or rematch-reserved lobby cards.
+
+## v0.27.3 - 2026-12-11
+
+### Visuals & UI
+- **Full-Quality Web Ground:** Web `High` and `Ultra` graphics now render live PC-quality procedural ground with 3D bump normals, while `Medium` adds sharp micro-grain and bump lighting over fast pre-baked chunks.
+- **Chat Attachment Button:** Swapped the lobby chat attachment button icon to a `+` symbol.
+
+### Fixes
+- Fixed ants entering or exiting the anthill leaving their shadow stuck partway through the animation.
+- Fixed the in-game Settings menu sizing on macOS Retina displays so it keeps comfortable breathing room instead of filling the entire window.
+- Fixed the Frame Rate Limit setting resetting on the next match or spectate in the desktop app.
+
+## v0.27.2 - 2026-12-10
+
+### Fixes
+- Desktop installers now bundle freshly regenerated 3D ant model packs with team-tinted mandibles, antennae, and legs.
+- Fixed WebGL2 shadow pop-in while panning on mobile and eliminated temporary ghost shadows left behind by ants carrying food.
+- Fixed the replay activity sparkline overflowing the top of the dock bar in horizontal landscape mode.
+- Made lobby chat placeholder text adapt cleanly to narrow mobile portrait screens without clipping.
+- Preserved continuous 3D zoom level across display aspect and resize transitions.
+
+## v0.27.1 - 2026-12-10
+
+### Gameplay & Desktop UI
+- **Match History custom filters:** Filter matches by **All**, **Real Players**, or **Bots Only**, search by player name or map, and filter or sort by Mode, Format, and Sort order (`Newest`, `Oldest`, `Highest Score`, `Most KOs`, `Longest`, `Most Watched`).
+- **Inline Restart & Update in Settings:** Checking for updates inside **Settings → Client Updates** now shows an inline **Restart & Update** (or **Download Update**) button right in the card once ready.
+
+### Fixes
+- **Settings → Profile & Updates** now shows your signed-in profile name instead of a `Guest NNNNNN` placeholder when signed in with Discord.
+
+## v0.27.0 - 2026-12-10
+
+### Gameplay, Visuals & Desktop
+- **Host-shared ambience & custom team colors in replays:** The lobby host now picks match ambience for all players, and both custom colony colors and match ambience are saved inside `.antsrep` replays and live spectate.
+- **WebGL2 performance upgrade:** Added dynamic resolution scaling with single-pass AMD FSR 1 upscaling, smoother panning, and CPU + GPU timing readout.
+- **Mobile & desktop chat improvements:** Mobile virtual keyboards no longer hide the chat composer, chat inputs auto-grow for multi-line messages, `/bots` replies display cleanly, and the mobile **Games** tab shows an active games badge.
+- **Desktop client & security upgrades:** Upgraded Electron to v45, added external-link host confirmation dialogs in the desktop app, strengthened desktop sign-in warnings, and restored **Legal · Privacy · Terms** links across the lobby, welcome card, and settings.
+
 ## v0.25.0 - 2026-12-09
 
 ### Gameplay & UI

@@ -1,14 +1,19 @@
 # Ants & Uncles — Desktop Releases
 
+> [!IMPORTANT]
+> **Desktop installers and automatic updates have moved to [`dchadd427/ants` Releases](https://github.com/dchadd427/ants/releases/latest).**
+>
+> `v0.27.4` is the final bridge release published here. Updating to `v0.27.4` automatically transitions your Ants & Uncles desktop client to receive all future updates (`v0.27.5+`) directly from `dchadd427/ants`.
+
 Official desktop installers and auto-updater packages for **Ants & Uncles**, a 3D real-time strategy remake of the 1998 classic.
 
 ## Download
 
-Grab the latest installer from the [**Releases**](https://github.com/dchadd427/ants-dist/releases/latest) page:
+Grab the latest installer from the [**Releases**](https://github.com/dchadd427/ants/releases/latest) page:
 
 | Platform | Package | Notes |
 | --- | --- | --- |
-| **Windows** | `Ants.Uncles.Setup.<version>.exe` | Standard NSIS installer with automatic updates |
+| **Windows** | `Ants-and-Uncles-Setup-<version>.exe` | Standard NSIS installer with automatic updates |
 | **macOS (Apple Silicon / Intel)** | `Ants & Uncles-<version>-arm64.dmg` / `-x64.dmg` | Drag **Ants & Uncles** to Applications |
 | **Linux** | `Ants-and-Uncles-<version>-x86_64.AppImage` | `chmod +x` and run directly |
 
@@ -41,7 +46,7 @@ shasum -a 256 -c SHA256SUMS --ignore-missing
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash "Ants.Uncles.Setup.0.24.4.exe" -Algorithm SHA256
+Get-FileHash "Ants-and-Uncles-Setup-0.27.4.exe" -Algorithm SHA256
 ```
 
 ## Changelog
